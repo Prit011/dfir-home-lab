@@ -1,0 +1,25 @@
+# Raw forensic evidence & exports
+*.evtx
+*.pcap
+*.pcapng
+*.mem
+*.raw
+*.dmp
+*.zip
+*.7z
+*.tar.gz
+*.log
+evidence-raw/
+
+# Secrets & environment files
+.env
+*.pem
+*.key
+*credentials*
+
+# OS & Python clutter
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+.vscode/
